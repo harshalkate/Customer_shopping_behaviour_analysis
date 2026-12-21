@@ -1,6 +1,6 @@
 # Customer_shopping_behaviour_analysis
 
-Just wrapped up an end-to-end customer behavior analysis! 📊
+Just wrapped up an end-to-end customer behavior analysis! 📊.
 
 🧹 Python (pandas): cleaned and prepared the data
 
