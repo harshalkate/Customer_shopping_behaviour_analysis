@@ -16,4 +16,4 @@ Key findings:
 
 ✅ About half of purchases use a discount, even among high spenders
 
-My recommendation: convert repeat buyers to subscribers, target discounts more selectively, and invest in new-customer acquisition.
+My recommendation: convert repeat buyers to subscribers, target discounts more selectively, and invest in new-customer acquisition..
